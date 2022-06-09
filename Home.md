@@ -1,10 +1,6 @@
 This it the repo for HighArc coding challenge. It has two repos SmoothieService and AuthenticationService. Both project have a CI/CD pipeline that will automatically update the Azure resource for the given service.
 
 General Notes
-Both the service did not get update to not require a code key to access.
-So every call must have Url Query Parameter:
-Authentication Service: code=ZKYwXFaYnSoXPfBRybF4ey_1PdFpXscCvf_1IoH_NZCWAzFuVgm52w==
-SmoothieService: code=iVmJh2EHKtpyFZ-Tq-7wsvgHsKjr58hQo6TMjWgC904iAzFuHz_euw==
 
 None of the infrastructure is automated.
 
@@ -30,7 +26,6 @@ Edit
 Jake Bottelberghe
 47m ago
 Authentication Service
-NOTE: you will need to add query parameter for all calls "code=ZKYwXFaYnSoXPfBRybF4ey_1PdFpXscCvf_1IoH_NZCWAzFuVgm52w=="
 
 GET https://higharcauthintication.azurewebsites.net/api/Authentication 
 It expects a JSON payload:
@@ -44,7 +39,6 @@ Status 200:
 The jwt value is required on most of the calls to in the Smoothie Service.
 
 Smoothie Service
-NOTE: you will need to add query parameter for all calls "code=tXburnAEKlJJFhEVqleNHgWHcwhkgnt8_uOKAIGTsL1RAzFuRuiYWw==&clientId=default"
 
 GET https://smoothieservice.azurewebsites.net/api/GetIngredients 
 Gets a list of all the ingredients that can be added to a Smoothie.
