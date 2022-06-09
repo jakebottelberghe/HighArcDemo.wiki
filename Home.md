@@ -1,3 +1,24 @@
+# Setup and run for local environments:
+
+**SQL:**
+You will need a local SQL service instance.
+Run file .\SQL\DatabaseTableCreation.sql in test data base to set up tables.
+
+In the .\SmoothieService\local.settings.json file you will need to replace the SqlServer, SqlUser, SqlPassword, and SqlDB with correct values.
+
+**Running**
+Prerequisite: Azure function Core Tools
+`npm install -g azure-functions-core-tools@3 --unsafe-perm true`
+
+If you are using Visual Studio Code you can open folder .\SmoothieService and .\AuthenticationService in separate instances and press f5.
+
+If you want to run from the command line you can run the following commands in each folder:
+`npm install `
+`npm run build`
+`func extensions install`
+`tsc`
+`func start`
+
 This it the repo for HighArc coding challenge. It has two repos SmoothieService and AuthenticationService. Both project have a CI/CD pipeline that will automatically update the Azure resource for the given service.
 
 General Notes
